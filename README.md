@@ -468,3 +468,6 @@ npx expo start -c
 
 -------
 参考地址：https://x.com/thedankoe/status/2010751592346030461
+
+------
+android:https://expo.dev/accounts/tuanhe/projects/reboot2026/builds/5e622bed-f055-4f91-8989-c0aec2c388fe
