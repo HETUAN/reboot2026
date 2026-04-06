@@ -1,0 +1,35 @@
+export const theme = {
+  colors: {
+    canvas: '#F5F7FF',
+    canvasAlt: '#EEF2FF',
+    paper: '#FFFFFF',
+    ink: '#111827',
+    muted: '#6B7280',
+    line: '#D9E0FF',
+    primary: '#6366F1',
+    primaryDeep: '#4338CA',
+    primarySoft: '#E0E7FF',
+    danger: '#EF4444',
+    dangerSoft: '#FEE2E2',
+    warning: '#F59E0B',
+    warningSoft: '#FEF3C7',
+    success: '#10B981',
+    successSoft: '#D1FAE5',
+    night: '#171A3A',
+  },
+  radius: {
+    sm: 14,
+    md: 20,
+    lg: 28,
+    pill: 999,
+  },
+  shadow: {
+    card: {
+      shadowColor: '#4338CA',
+      shadowOffset: { width: 0, height: 10 },
+      shadowOpacity: 0.08,
+      shadowRadius: 22,
+      elevation: 5,
+    },
+  },
+};
