@@ -471,3 +471,6 @@ npx expo start -c
 
 ------
 android:https://expo.dev/accounts/tuanhe/projects/reboot2026/builds/5e622bed-f055-4f91-8989-c0aec2c388fe
+
+------
+todo: 更新app后保存历史数据
